@@ -1,14 +1,19 @@
 {
-  "name": "ระบบบันทึกสุขภาพชุมชน",
-  "short_name": "สุขภาพชุมชน",
-  "start_url": "asom.html",
+  "name": "ระบบบันทึกสุขภาพชุมชน NCD รพ.สต.บ้านศรีสุข",
+  "short_name": "สุขภาพชุมชน NCD",
+  "start_url": "./asom.html",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#2563eb",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
   "icons": [
     {
-      "src": "Logo.png",
+      "src": "./assets/aistudio/Logo_fc0b186b.png",
       "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/aistudio/Logo_fc0b186b.png",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ]
